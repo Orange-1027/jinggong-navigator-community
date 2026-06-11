@@ -1,0 +1,31 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+.vercel/
+
+# Local runtime logs
+*.log
+*.err
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary tooling
+tools/
+%SystemDrive%/
+
+# Existing presentation workspace files that should not be published
+outputs/
+学业指导中心-胡锦诚_优化版_预览图/
+~$*
+*.pptx
+*.pdf
+*.docx
+*.jpg
+*.jpeg
+*.png
+
+# Keep website assets
+!public/
+!public/*.png
